@@ -1,19 +1,23 @@
-# FORMANOS VICE — Official GTA VI Launcher & Mirror
+# FORMANOS VICE
 
-> **الإصدار الرسمي الموثّق (v5.0)** • توقيع وحماية **FORMANOS**
+لانشر GTA VI على الكمبيوتر، ملف واحد: FormanosVice.exe
+الإصدار الحالي: v5.0
 
-لانشر مستقل بملف واحد (FormanosVice.exe) لتشغيل وتجهيز **GTA VI** على الكمبيوتر بأعلى جودة وثبات:
+## وش يسوي؟
 
-- **معالج إعداد تلقائي لأصدقائك (4 خطوات):** يفحص كرت الشاشة والمعالج ويختار تلقائياً بين **VODKA** أو **LARP** مع تحميل ملفات التشغيل تلقائياً.
-- **تحديث ذاتي + مرآة رسمية مع فحص SHA-256:** يتحقق من التحديثات تلقائياً من هذا المستودع مع فحص بصمة الملف قبل التثبيت.
-- **حزمة منيو FORMANOS المعرّب (FormanosMenuPack.zip):** مود منيو معرّب بالكامل (6,463 نص) + ثيم وبنر **FORMANOS Gold** + إضافة **ملابس فورمانوس الكاملة v2.2** بضغطة زر.
-- **5 ثيمات فخمة** (Gold • Emerald • Vice • Sunset • Carbon) + **وضع الألعاب الذكي** + **مشاركة كود الإعدادات (FV5-...)**.
-- **حماية توقيع وهوية FORMANOS** بتحقق تشفيري SHA-256 مدمج داخل اللانشر.
+- يفحص كرت الشاشة والمعالج، ويختار إعدادات التشغيل المناسبة لجهازك (VODKA أو LARP) وينزّل ملفات التشغيل المطلوبة.
+- يتحقق من التحديثات من هذا المستودع، ويتأكد من بصمة SHA-256 قبل التثبيت.
+- يثبّت حزمة منيو FORMANOS المعرّبة (FormanosMenuPack.zip): تعريب كامل للمنيو، ثيم FORMANOS Gold، وحزمة ملابس فورمانوس v2.2.
+- فيه 5 ثيمات: Gold، Emerald، Vice، Sunset، Carbon.
+- وضع ألعاب ذكي، وإمكانية مشاركة إعداداتك بكود (FV5-...).
 
-## التحميل السريع (Download)
-1. افتح صفحة **[Releases](https://github.com/formanos-gg/formanos-vice/releases/latest)**.
-2. حمّل **FormanosVice.exe** وشغّله مباشرة (ملف واحد فقط بدون أي ملفات جانبية).
-3. للتحقق من سلامة الملف، قارن بصمة **SHA-256** مع **SHA256SUMS.txt**.
+## التحميل
+
+1. ادخل صفحة [Releases](https://github.com/formanos-gg/formanos-vice/releases/latest).
+2. نزّل FormanosVice.exe وشغّله. ما يحتاج ملفات إضافية.
+3. إذا حبيت تتأكد من سلامة الملف، قارن بصمة SHA-256 مع ملف SHA256SUMS.txt.
 
 ---
-*Copyright © 2026 FORMANOS. Official distribution repository — contains release binaries and mirror catalog only (no game files).*
+
+هذا المستودع مخصص لتوزيع اللانشر وملفات التحديث فقط، ولا يحتوي على ملفات اللعبة.
+© 2026 FORMANOS
