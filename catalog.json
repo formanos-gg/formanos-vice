@@ -1,27 +1,29 @@
 {
-  "schema": 1,
-  "launcherVersion": "v5.0",
+  "schema": 2,
+  "launcherVersion": "v5.1",
   "officialRepo": "formanos-gg/formanos-vice",
   "vodka": {
-    "repo": "skuza-oss/vodka",
+    "apiUrl": "https://git.gtahub.st/api/v1/repos/skuza/vodka/releases/latest",
+    "version": "v0.9.0",
     "asset": "vodka-win64.zip",
-    "sizeText": "~22 MB + Runtimes"
+    "mirrorUrl": "https://git.gtahub.st/skuza/vodka/releases/download/v0.9.0/vodka-win64.zip",
+    "sizeText": "~26 MB + Runtimes"
   },
   "larp": {
-    "repo": "larpcity/larp",
+    "apiUrl": "https://git.larpcity.xyz/api/v1/repos/larpcity/larp/releases?limit=8",
     "fallbackTag": "v1.3.1",
     "sizeText": "~128 MB"
   },
   "formanos_menu": {
     "repo": "formanos-gg/formanos-vice",
-    "version": "v5.0",
+    "version": "v5.1",
     "asset": "FormanosMenuPack.zip",
-    "downloadUrl": "https://github.com/formanos-gg/formanos-vice/releases/download/v5.0/FormanosMenuPack.zip",
-    "sha256Url": "https://github.com/formanos-gg/formanos-vice/releases/download/v5.0/SHA256SUMS.txt",
-    "sizeText": "5.0 MB"
+    "downloadUrl": "https://github.com/formanos-gg/formanos-vice/releases/download/v5.1/FormanosMenuPack.zip",
+    "sha256Url": "https://github.com/formanos-gg/formanos-vice/releases/download/v5.1/SHA256SUMS.txt",
+    "sizeText": "9.7 MB"
   },
   "arabic": {
     "repo": "enma/gta6-arabic",
-    "sizeText": "~18 MB"
+    "sizeText": "~87 MB"
   }
 }
